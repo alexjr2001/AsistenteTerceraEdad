@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.aar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Local
+local.properties
+
+# Build cache
+.build/
+*.class
+*.jar
+*.zip
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

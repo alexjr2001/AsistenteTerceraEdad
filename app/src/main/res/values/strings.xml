@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asistente Digital</string>
+    
+    <color name="blue_primary">#2196F3</color>
+    <color name="gray">#757575</color>
+</resources>
